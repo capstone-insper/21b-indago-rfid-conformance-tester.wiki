@@ -1,10 +1,13 @@
 
 
 ## 10.8
-
-Encontros segunda e sexta; primeira etapa ler doc. RFID.
+Reunião inicial com o Professor Orientador Rafael Corsi, introdução ao projeto.
+Marcamos nossas reuniões periódicas para as segundas e sextas às 9h45; primeira etapa ler doc. RFID.
 
 ## 18.8
+Conversa inicial com a Indago devices, com a qual conversamos diretamente com o Owner Shep; O qual apontou que devemos implementar a comunicação sob o protocolo CRC 5/16 em hardware; 
 
-Conversa com Shep; Shep falou para ver o CRC em hardware; 
+## 20.8
+Reunião de fechamento de sprint com R. Corsi, o qual nos deu uma aula de boas praticas para programação de baixo nível (VHDL), e nos colocou de volta aos trilhos.
+
 
