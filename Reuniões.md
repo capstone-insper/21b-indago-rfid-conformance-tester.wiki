@@ -2,5 +2,9 @@
 
 ## 10.8
 
-Econtros segunda e sexta; primeira etapa ler doc. RFID.
+Encontros segunda e sexta; primeira etapa ler doc. RFID.
+
+## 18.8
+
+Conversa com Shep; Shep falou para ver o CRC em hardware; 
 
