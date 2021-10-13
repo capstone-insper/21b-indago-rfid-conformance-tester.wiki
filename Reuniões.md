@@ -10,4 +10,29 @@ Conversa inicial com a Indago devices, com a qual conversamos diretamente com o 
 ## 20.8
 Reunião de fechamento de sprint com R. Corsi, o qual nos deu uma aula de boas praticas para programação de baixo nível (VHDL), e nos colocou de volta aos trilhos.
 
+## 13.10
+sinais de controle no encoder
 
+contador de bits enviados
+
+precisamos testar -> escolher wisp5 ou projeto antigo
+
+adequar as funções
+
+funçooes configurar tari
+
+funções de config de envio (preamble ou frame-sync)
+
+marcar reunião com shep
+
+sobre design e user side
+
+pensar em como as coisas vao funcionar. 
+
+Criar um main.c que será que simula uma comunicação completa com a tag
+
+implementar modulo loop back que ira checar se é uma tag ou um sistema de testes
+
+shep mencionou que queria uma copia da memoria da tag no reader
+
+fazer o tari drifter
