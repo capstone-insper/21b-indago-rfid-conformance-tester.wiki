@@ -10,7 +10,7 @@ Conversa inicial com a Indago devices, com a qual conversamos diretamente com o 
 ## 20.8
 Reunião de fechamento de sprint com R. Corsi, o qual nos deu uma aula de boas praticas para programação de baixo nível (VHDL), e nos colocou de volta aos trilhos.
 
-##10.09
+## 10.09
 Reunião técnica, discutimos sobre o decoder e o iteramos. Está num estágio bom de desenvolvimento
 
 ## 13.10
