@@ -14,28 +14,30 @@ Reunião de fechamento de sprint com R. Corsi, o qual nos deu uma aula de boas p
 Reunião técnica, discutimos sobre o decoder e o iteramos. Está num estágio bom de desenvolvimento
 
 ## 13.10
-sinais de controle no encoder
 
-contador de bits enviados
+ale ->documentar com doxygen
+arfel -> sinais de controle no encoder
 
-precisamos testar -> escolher wisp5 ou projeto antigo
+arfel ->contador de bits enviados
 
-adequar as funções
+cabeça-> precisamos testar -> escolher wisp5 ou projeto antigo
 
-funçooes configurar tari
+lucas->adequar as funções
 
-funções de config de envio (preamble ou frame-sync)
+arfel/lucas ->funçoes configurar tari
 
-marcar reunião com shep
+arfel/lucas ->funções de config de envio (preamble ou frame-sync)
 
-sobre design e user side
+nos -> marcar reunião com shep
 
-pensar em como as coisas vao funcionar. 
+Shep/nos ->sobre design e user side
 
-Criar um main.c que será que simula uma comunicação completa com a tag
+Lucas ->pensar em como as coisas vao funcionar. 
 
-implementar modulo loop back que ira checar se é uma tag ou um sistema de testes
+Lucas ->Criar um main.c que será que simula uma comunicação completa com a tag
 
-shep mencionou que queria uma copia da memoria da tag no reader
+Bruno -> implementar modulo loop back que ira checar se é uma tag ou um sistema de testes
 
-fazer o tari drifter
+REUNIÃO COM SHEP -> shep mencionou que queria uma copia da memoria da tag no reader e ver o que ele espera do conformace tester com o usuario
+
+next ->fazer o tari drifter
